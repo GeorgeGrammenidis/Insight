@@ -1719,7 +1719,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   dialogueLines:
-  - 'Rosa:  That''s me and Irene! And she is alive?'
+  - 'Rosa:  That''s me and... WAIT SHE IS STILL ALIVE?'
   - 'Alt Guardian:  Presumably not the case in your universe?'
   - 'Rosa: No... A terrible incident happened...'
   dialogueManager: {fileID: 479670989}

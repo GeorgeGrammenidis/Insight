@@ -1488,8 +1488,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4277690341762302678, guid: 1e8c928c21f4adb41a3a08e199212d1a, type: 3}
       propertyPath: dialogueLines.Array.data[0]
-      value: 'Rosa:  Why? Why am I here? I managed to terminate the cycle of physical
-        reincarnation.'
+      value: 'Rosa:  Why? Why am I here? I escaped!'
       objectReference: {fileID: 0}
     - target: {fileID: 4277690341762302678, guid: 1e8c928c21f4adb41a3a08e199212d1a, type: 3}
       propertyPath: dialogueLines.Array.data[1]

@@ -1294,23 +1294,30 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   dialogueLines:
-  - 'The Powers That Be: What insight have you acquired?'
+  - 'The Powers That Be: What is your takeaway?'
+  - 'Ego: When things are rough, it is easy to lose your will to live and sense of
+    purpose. Why exist? What''s the bottom line? What''s the point?'
   - 'Id: We live in a small floating rock that is tiny and insignificant compared
     to the vastness of space.'
-  - 'Id: We live a short life that is insignificant compared to the length of time
-    itself. Eventually we all die and sooner or later we will be forgotten.'
-  - 'Super Ego: But at the same time, our existence, our lives and our unique personalities
-    are so statistically unlikely, it is kind of amazing.'
-  - 'Super Ego: There is a marvelous beauty in the scale and complexity of the physical
-    world and the human mind and it is amazing we get to experience it as our own
-    unique selves.'
+  - 'Id: We live a life that is short and insignificant compared to the length of
+    time itself. Eventually we all die and sooner or later we will be forgotten.'
+  - 'Super Ego: But at the same time, each person''s existence is so unique and statistically
+    unlikely, it is kind of amazing.'
+  - 'Super Ego: There is something so marvelous in the scale and complexity of the
+    physical world and the human mind and it is wonderful we get to experience it
+    as our own unique selves.'
+  - 'Super Ego: We need to contemplate how unprecedented and unlikely is each person''s
+    existence and make the best use of every day we live.'
+  - 'Ego: Many experiences are similar, but each person''s mind and soul are their
+    own.'
   - ' Ego: The alternative would be not existing, so we should cherish every moment
     we have.'
   - 'Ego: There is much sadness and tragedy in life but also so much beauty to the
     world. The former helps the latter shine all the more bright.'
-  - 'Rosa: Stopping your life will not bring back a lost loved one. And that is also
-    not what our dead loved ones will want from us anyway.'
-  - 'The Powers That Be: There you go then. You are free.'
+  - 'Rosa: Giving up you will not bring back what is lost.'
+  - 'The Powers That Be: You won.'
+  - 'Rosa: Won what? Insight?'
+  - 'The Powers That Be:  No. Something greater. Time to set you free.'
   dialogueManager: {fileID: 605459489}
   autoTrigger: 1
   player: {fileID: 2038367849}

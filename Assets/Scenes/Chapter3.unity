@@ -7835,13 +7835,12 @@ MonoBehaviour:
   - 'Shadow:  Do you think the material world is a product of your consciousness
     and perception? Or do you think your consciousness and perception are products
     of the material world?'
-  - 'Rosa:  Obviously the latter. My consciousness is the result of chemical reactions
-    in my brain. Me being able to perceive the world is the result of information
-    from my eyes, ears, hands etc. Those exist in an already existing material world.'
+  - 'Rosa:  Obviously the latter. Otherwise...'
   - 'Shadow:   So if your existence is torment, the path forward would be to terminate
     your physical existence.'
   - 'Rosa:  You want me to...'
   - 'Shadow:  No, YOU want to'
+  - 'Rosa: NO'
   dialogueManager: {fileID: 1321229673}
   autoTrigger: 1
   player: {fileID: 1359140895}

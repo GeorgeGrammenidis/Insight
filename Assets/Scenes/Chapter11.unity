@@ -1297,7 +1297,6 @@ MonoBehaviour:
   - 'The Powers That Be: Welcome. I represent the Powers That Be'
   - 'Rosa: Why do you look like my shadow?'
   - 'The Powers That Be: Are you ready for one last challenge?'
-  - 'Rosa: Wait, you are the one causing this?'
   dialogueManager: {fileID: 605459489}
   autoTrigger: 1
   player: {fileID: 2038367849}

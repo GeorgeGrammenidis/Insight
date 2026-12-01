@@ -1447,7 +1447,7 @@ MonoBehaviour:
     tools in the game. Go find them.'
   - 'Rosa:   Okay but I have another question.'
   - '?:   Shoot.'
-  - 'Rosa:  So far I have assumed I passed out or  lost it after the incident and
+  - 'Rosa:  So far I have assumed I passed out or lost it after the incident and
     all of this is a hallucination or dream of sorts. '
   - 'Rosa: A dream that flunctuates between absurd interactions in surreal environments
     and a total collapse of realism, with me navigating weird architecture airborne
@@ -1460,8 +1460,6 @@ MonoBehaviour:
   - 'Rosa:  But who are you really?'
   - '?: You know who I am.'
   - 'Rosa:  No way.'
-  - '?:  Say my name.'
-  - 'Rosa:   Minerva.'
   - 'Minerva:   Go seek the powers that be Rosa.'
   dialogueManager: {fileID: 479670989}
   autoTrigger: 1

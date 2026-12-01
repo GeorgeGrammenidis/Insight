@@ -1819,12 +1819,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   dialogueLines:
-  - 'Minerva:  I will help out here.'
+  - '?:  I will help out here.'
   - 'Rosa:  I sure need it.'
-  - 'Minerva:  The Powers That Be designed a way to access them directly.'
+  - '?:  The Powers That Be designed a way to access them directly.'
   - 'Rosa:  Which is?'
-  - 'Minerva: Entering the portals in a specific order.'
-  - 'Minerva: Timeline, then space, then mind.'
+  - '?: Entering the portals in a specific order.'
+  - '?: Timeline, then space, then mind.'
   dialogueManager: {fileID: 479670989}
   autoTrigger: 1
   player: {fileID: 493836234}

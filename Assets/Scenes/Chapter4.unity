@@ -351,18 +351,23 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   dialogueLines:
-  - 'Rosa:  Master, you survived the incident.'
-  - 'Master:  It appears you also survived.'
-  - 'Rosa:   You are right. But how? I just committed suicide.'
-  - 'Master:   You think you can escape torment that easily? Your soul is carried
-    from body to body.'
-  - 'Rosa:  I am a reincarnation? But how can that be? I retain my memories, age
-    and physical appearance.'
-  - 'Master:  In this realm I am not engaging with the physical version of you but
-    with the abstract concept of you.'
-  - 'Rosa:  How do I escape then?'
-  - 'Master: The religions of the east claim your soul has to escape the cycle of
-    reincarnation.  Like the flame of a candle being blown away.'
+  - 'Rosa: Master, you survived the incident.'
+  - 'Master: It appears you also survived.'
+  - 'Rosa:  You are right. But my sanity has not.'
+  - 'Master:  Even before the events took place, you were already nuts.'
+  - 'Rosa: ...'
+  - 'Master: Want to talk about it?'
+  - 'Rosa: You know how there are some things you have known your whole life. And
+    then all of a sudden...'
+  - 'Master: They turn out to have been a lie?'
+  - 'Rosa: No, not exactly. It is not like you found something contradictory. You
+    found a missing piece of the same puzzle.'
+  - 'Master: Not a different story, but a hidden part of the same one you thought
+    you knew.'
+  - 'Rosa: Yes. But somehow, that is worse. It changes EVERYTHING.'
+  - 'Master: You read the "Apocryphon of John".'
+  - 'Rosa: Yes... And that lead me to the other ones...'
+  - 'Master: Well, adapt and grow.'
   dialogueManager: {fileID: 605459489}
   autoTrigger: 1
   player: {fileID: 2038367849}
